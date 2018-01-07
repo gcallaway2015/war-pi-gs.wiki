@@ -6,4 +6,4 @@ The name of the project is inspired by the Black Sabbath song [War Pigs](https:/
 
 The first time I loaded a Raspberry Pi, I used Noobs. This time, I think I will go straight for the Raspian image as described on the [Raspberry Pi Software Help Page](https://www.raspberrypi.org/learning/software-guide/quickstart/).
 
-Kismet is at the center of this project. Really, I am just loading their software with some good examples provided by the links above. There is a new version available, so my plan is to install that one. Why lag? 
+[Kismet](https://www.kismetwireless.net/) is at the center of this project. Really, I am just loading their software with some good examples provided by the links above. There is a new version available, so my plan is to install that one. Why lag? 
